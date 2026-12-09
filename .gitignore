@@ -1,0 +1,24 @@
+# --- auto backup ignores ---
+node_modules/
+.venv/
+venv/
+vendor/
+__pycache__/
+*.pyc
+dist/
+build/
+.next/
+out/
+.nuxt/
+.svelte-kit/
+coverage/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+*.zip
+.DS_Store
+.codegraph/
+.playwright-mcp/
